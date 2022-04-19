@@ -14,7 +14,7 @@ Sparkfun Thumb Joystick
 Wiring:   
 Sparkfun Thumb Joystick:
 
-![image](https://user-images.githubusercontent.com/55115625/163012046-a360aad3-754a-40ca-a0ea-e39c9d3d839e.png)
+![Snip](https://user-images.githubusercontent.com/55115625/164071228-a6d525d9-9f87-42ee-b80d-b31d943a4a55.png)
 
 Pushbuttons:   
     

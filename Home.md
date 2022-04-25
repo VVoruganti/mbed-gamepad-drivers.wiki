@@ -2,7 +2,7 @@ Welcome to the mbed-gamepad-drivers wiki!
 (ECE - 4180 Final Project) 
 
 Team Members:   
-Vineeth Voruganti
+Vineeth Voruganti  
 Srikar Tallapragada    
 Joshua Chang
 
